@@ -190,11 +190,10 @@ p { margin: 0 0 1.1rem; }
   .curric-grid, .terms { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
-  .d-roots { grid-template-columns: 1fr; gap: 0; }
-  .d-roots .d-node + .d-node { margin-top: .75rem; }
-  .d-join { height: 1.75rem; }
-  .d-join::before { display: none; }
-  .d-join::after { top: 0; height: 1.75rem; }
+  .d-roots { grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .d-roots .d-node { padding: .8rem .55rem; }
+  .d-roots .d-name { font-size: 1.15rem; }
+  .d-roots .d-sub { font-size: .82rem; }
   .d-lead { width: 100%; }
 }
 
