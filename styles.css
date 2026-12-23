@@ -235,6 +235,7 @@ p { margin: 0 0 1.1rem; }
 .name-kanji h1, .name-kanji h2 { margin-bottom: 0; }
 .name-kanji-hero { margin-bottom: 1.25rem; }
 .callout .name-kanji { margin-bottom: 1.25rem; }
+.callout > p { font-family: var(--sans) !important; }
 .kanji { width: auto; flex: 0 0 auto; display: block; }
 .kanji-ryujin { height: clamp(9.5rem, 17vw, 12.5rem); }
 .kanji-jiyu { height: clamp(6.5rem, 11vw, 8rem); }
